@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en" class="bg-space">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Your Name | Portfolio</title>
+  <meta name="description" content="Personal portfolio of Your Name: projects, skills and a 30-second intro.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: { extend: { colors: {
+        space: "#0b1020", panel: "#141b34", portal: "#97ce4c",
+        lab: "#aee4f2", morty: "#f5d84a", schwifty: "#ff5fa2"
+      } } }
+    };
+  </script>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-space text-lab/90 antialiased min-h-screen">
+
+  
+  <header class="sticky top-0 z-50 bg-space/90 backdrop-blur border-b-2 border-portal">
+    <nav class="max-w-5xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-2" aria-label="Main navigation">
+      <a href="#hero" class="font-display text-2xl text-portal">Your Name</a>
+      <ul class="flex flex-wrap gap-x-5 gap-y-1 text-sm font-medium">
+        <li><a class="nav-link" href="#video">Intro</a></li>
+        <li><a class="nav-link" href="#about">About</a></li>
+        <li><a class="nav-link" href="#skills">Skills</a></li>
+        <li><a class="nav-link" href="#projects">Projects</a></li>
+        <li><a class="nav-link" href="#exhibit">Exhibit</a></li>
+        <li><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    
+    <section id="hero" class="max-w-5xl mx-auto px-4 py-16 md:py-24 grid md:grid-cols-2 gap-12 items-center">
+      <div class="order-2 md:order-1 text-center md:text-left">
+        <h1 class="font-display text-5xl sm:text-6xl md:text-7xl text-morty leading-none">Hi, I'm James</h1>
+        <!-- EDIT: write this in your own voice -->
+        <p class="mt-5 text-lg max-w-md mx-auto md:mx-0">
+          I'm a 2nd-year IT student from Mambusao who builds websites between rounds of Rick and Morty. HUSS HUSS HUSS, let's make something more bisaya.
+        </p>
+        <a href="#projects" class="inline-block mt-7 px-6 py-3 bg-portal text-space font-bold rounded-full hover:bg-morty transition-colors">See my projects</a>
+      </div>
+      <div class="order-1 md:order-2 flex justify-center">
+        <div class="portal">
+          <div class="portal-photo">
+            <!-- EDIT: put a clear, well-lit photo of your face at images/profile.jpg -->
+            <img src="3.jpg" alt="Portrait of Your Name, smiling and facing the camera" width="256" height="256">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    
+    <section id="video" class="max-w-3xl mx-auto px-4 py-12">
+      <h2 class="font-display text-4xl text-portal mb-4">Meet me in 30 seconds</h2>
+      <div class="rounded-2xl overflow-hidden border-4 border-portal shadow-[0_0_30px_#97ce4c66] bg-black">
+        <!-- EDIT: add your compressed MP4 at videos/intro.mp4 -->
+        <video class="w-full" controls preload="metadata" poster="images/profile.jpg">
+          <source src="videos/intro.mp4" type="video/mp4">
+          Your browser doesn't support video. <a href="videos/intro.mp4">Download the intro.</a>
+        </video>
+      </div>
+      <p class="mt-3 text-sm text-lab/70">In this video I introduce myself and walk through my favorite project.</p>
+    </section>
+
+    
+    <section id="about" class="max-w-3xl mx-auto px-4 py-12">
+      <h2 class="font-display text-4xl text-portal mb-4">About me</h2>
+      <!-- EDIT: tell your real story: where you're from, how you got into tech, what drives you -->
+      <div class="space-y-4 text-lg leading-relaxed">
+        <p>I grew up in Mambusao, Capiz, where People there work hard, and it taught me to do the same. I got into tech when my parents encouraged me to take this course because I was interested in creating things with code.</p>
+        <p>What drives me is to challenge myself and continuously learn new skills. When I'm not coding, you'll find me doing my daily routine like home workout,listening to music, and also my favorite activity is Cycling.</p>
+      </div>
+      <ul class="mt-6 flex flex-wrap gap-3 text-sm">
+        <!-- EDIT: "currently into" list -->
+        <li class="px-4 py-2 rounded-full bg-panel border border-schwifty">Playing: Mobile Legends and Call of Duty</li>
+        <li class="px-4 py-2 rounded-full bg-panel border border-schwifty">Listening to: "Drake and The Weeknd"</li>
+        <li class="px-4 py-2 rounded-full bg-panel border border-schwifty">Motto: "99% coffee, 1% code, 100% Kastigo."</li>
+      </ul>
+    </section>
+
+    
+    <section id="skills" class="max-w-5xl mx-auto px-4 py-12">
+      <h2 class="font-display text-4xl text-portal mb-6">Skills and tools</h2>
+      <div class="grid sm:grid-cols-3 gap-5">
+        <article class="bg-panel rounded-2xl p-5 border-t-4 border-portal">
+          <h3 class="font-display text-2xl text-morty">Front-end</h3>
+          <ul class="mt-3 space-y-1"><li>HTML</li><li>CSS</li><li>Tailwind CSS</li></ul>
+        </article>
+        <article class="bg-panel rounded-2xl p-5 border-t-4 border-morty">
+          <h3 class="font-display text-2xl text-morty">Design Tools</h3>
+          <ul class="mt-3 space-y-1"><li>Canva and Figma</li></ul>
+        </article>
+        <article class="bg-panel rounded-2xl p-5 border-t-4 border-schwifty">
+          <h3 class="font-display text-2xl text-morty">Back-end</h3>
+          <!-- EDIT: only list what you actually know -->
+          <ul class="mt-3 space-y-1"><li>Git and GitHub</li><li>VS Code</li><li>Vercel</li></ul>
+        </article>
+      </div>
+    </section>
+
+    
+    <section id="projects" class="max-w-5xl mx-auto px-4 py-12">
+      <h2 class="font-display text-4xl text-portal mb-6">Projects</h2>
+      <!-- EDIT: replace with 3+ real projects, add a screenshot in images/ -->
+      <div class="grid md:grid-cols-3 gap-6">
+        <article class="bg-panel rounded-2xl overflow-hidden flex flex-col">
+          <img src="image 1.png" alt="Screenshot of Project One" width="400" height="225" loading="lazy" class="w-full h-44 object-cover bg-space">
+          <div class="p-5 flex flex-col flex-1">
+            <h3 class="font-display text-2xl text-morty">Project One</h3>
+            <p class="mt-2 flex-1">This is our Grid Project to sir Villy for our Midterm project.</p>
+            <p class="mt-3 text-sm text-portal">HTML, Tailwind CSS</p>
+            <a href="#" class="mt-3 font-bold text-schwifty hover:text-morty">View project</a>
+          </div>
+        </article>
+        <article class="bg-panel rounded-2xl overflow-hidden flex flex-col">
+          <img src="image 2.png" alt="Screenshot of Project Two" width="400" height="225" loading="lazy" class="w-full h-44 object-cover bg-space">
+          <div class="p-5 flex flex-col flex-1">
+            <h3 class="font-display text-2xl text-morty">Project Two</h3>
+            <p class="mt-2 flex-1">This is our PT1 Final Project to Ma'am Jhen.</p>
+            <p class="mt-3 text-sm text-portal">Figma</p>
+            <a href="#" class="mt-3 font-bold text-schwifty hover:text-morty">View project</a>
+          </div>
+        </article>
+        <article class="bg-panel rounded-2xl overflow-hidden flex flex-col">
+          <img src="image 3.png" alt="Screenshot of Project Three" width="400" height="225" loading="lazy" class="w-full h-44 object-cover bg-space">
+          <div class="p-5 flex flex-col flex-1">
+            <h3 class="font-display text-2xl text-morty">Project Three</h3>
+            <p class="mt-2 flex-1">This is my Final Database Project to Sir Clifton</p>
+            <p class="mt-3 text-sm text-portal">MS Access</p>
+            <a href="#" class="mt-3 font-bold text-schwifty hover:text-morty">View project</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+   
+    <section id="exhibit" class="max-w-5xl mx-auto px-4 py-12">
+      <h2 class="font-display text-4xl text-portal mb-6">Exhibit</h2>
+      <!-- EDIT: showcase anything you want on display (art, photos, setup, collections) and add images/exhibit1.jpg etc. -->
+      <div class="grid sm:grid-cols-2 md:grid-cols-3 gap-6">
+        <figure class="bg-panel rounded-2xl overflow-hidden flex flex-col">
+          <img src="image5.jpg" alt="Exhibit item 1: describe what the photo shows" width="400" height="300" loading="lazy" class="w-full h-52 object-cover bg-space">
+          <figcaption class="p-5">
+            <h3 class="font-display text-2xl text-morty">Exhibit Item 1</h3>
+            <p class="mt-2">In this image, We're doing "do what the emoji shown." </p>
+          </figcaption>
+        </figure>
+        <figure class="bg-panel rounded-2xl overflow-hidden flex flex-col">
+          <img src="image6.jpg" alt="Exhibit item 2: describe what the photo shows" width="400" height="300" loading="lazy" class="w-full h-52 object-cover bg-space">
+          <figcaption class="p-5">
+            <h3 class="font-display text-2xl text-morty">Exhibit Item 2</h3>
+            <p class="mt-2">In this image, We are playing a boxing game.</p>
+          </figcaption>
+        </figure>
+        <figure class="bg-panel rounded-2xl overflow-hidden flex flex-col">
+          <img src="image7.jpg" alt="Exhibit item 3: describe what the photo shows" width="400" height="300" loading="lazy" class="w-full h-52 object-cover bg-space">
+          <figcaption class="p-5">
+            <h3 class="font-display text-2xl text-morty">Exhibit Item 3</h3>
+            <p class="mt-2">In this image, We are playing a game of pokemon.</p>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    
+    <section id="contact" class="max-w-3xl mx-auto px-4 py-16 text-center">
+      <h2 class="font-display text-4xl text-portal mb-4">Contact</h2>
+      <p class="text-lg">Got an idea, a project, or a Bisaya to Explore? Send me a message.</p>
+      <ul class="mt-6 flex flex-wrap justify-center gap-4">
+        <li><a class="inline-block px-5you py-3 rounded-full bg-portal text-space font-bold hover:bg-morty transition-colors" href="mailto:you@example.com">Santiagolipura@gmail.com</a></li>
+        <li><a class="inline-block px-5 py-3 rounded-full border-2 border-portal hover:border-morty hover:text-morty transition-colors" href="https://github.com/your-username">GitHub</a></li>
+      </ul>
+    </section>
+  </main>
+
+  
+
+</body>
+</html>
